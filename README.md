@@ -81,7 +81,7 @@ diabetes-prediction/
 1. **Clone the repository**
 
    ```bash
-   git clone <repository-url>
+   git clone git@github.com:albertoivo/diabetes-prediction.git
    cd diabetes-prediction
    ```
 
